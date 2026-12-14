@@ -33,7 +33,7 @@
     "url": "https://github.com/skyf0l/sveltekit-helmet"
   },
   "dependencies": {
-    "helmet": "^8.3.0"
+    "helmet": "^9.0.0"
   },
   "devDependencies": {
     "@eslint/compat": "^2.1.0",
