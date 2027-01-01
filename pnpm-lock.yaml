@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       helmet:
-        specifier: ^8.3.0
-        version: 8.3.1
+        specifier: ^9.0.0
+        version: 9.0.0
     devDependencies:
       '@eslint/compat':
         specifier: ^2.1.0
@@ -1543,9 +1543,9 @@ packages:
     resolution: {integrity: sha512-o5cIFPKDvcNbz8gjVfiguXhjnByXuEPLT3c39hsxD59sLA/6odMTRQNT2DFskAo/i8URfwLZfnqJG1xjVCBi+Q==}
     engines: {node: '>=22.18'}
 
-  helmet@8.3.1:
-    resolution: {integrity: sha512-lanF8Fty4Q28Mg8A6FVPhBTgtEb+grzFhwLyc2VzWqHUN7/i1BAeObw7ChDB4aN+hSQJmF+w+53wYpuEV851lg==}
-    engines: {node: '>=18.0.0'}
+  helmet@9.0.0:
+    resolution: {integrity: sha512-qUB7OsI+3U0xCSYLJZE10TwIwG+I87WtJYUhSc/A/uEiWMYW8y425Ey8OODnZXm+P8WCr8qdtWEMHnH2D/bgfg==}
+    engines: {node: '>=22.0.0'}
 
   hookified@1.15.1:
     resolution: {integrity: sha512-MvG/clsADq1GPM2KGo2nyfaWVyn9naPiXrqIe4jYjXNZQt238kWyOGrsyc/DmRAQ+Re6yeo6yX/yoNCG5KAEVg==}
@@ -3747,7 +3747,7 @@ snapshots:
     dependencies:
       hookified: 3.3.1
 
-  helmet@8.3.1: {}
+  helmet@9.0.0: {}
 
   hookified@1.15.1: {}
 
